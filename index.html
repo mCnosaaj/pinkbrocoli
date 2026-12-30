@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pink broccoli</title>
+<meta name="description" content="Welcome to Pink Broccoli, Auckland's newest culinary destination. We're redefining the café experience with vibrant dishes, quality ingredients, and a dash of daring.">
+<meta property="og:title" content="Pink broccoli">
+<meta property="og:url" content="https://www.pinkbroccoli.nz/">
+<meta name="theme-color" content="#e9d4ce">
+<link rel="icon" href="assets/img/plates/bene.webp" type="image/webp">
+<link rel="preload" href="assets/fonts/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/plates/hero.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="no-motion">
+<a class="skip" href="#our-menu">Skip to main content</a>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home">Pink broccoli</a>
+  <div class="time" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5"/><line id="navHour" x1="12" y1="12" x2="12" y2="7"/><line id="navMin" x1="12" y1="12" x2="12" y2="4"/></svg>
+    <span id="navTime">6:30 AM</span>
+  </div>
+  <nav id="links" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#our-menu">Our Menu</a>
+    <a href="#our-story">Our Story</a>
+    <a href="#your-order" class="order-nav">Your order <span id="navCount" hidden></span></a>
+    <a href="#location-hours">Location &amp; Hours</a>
+    <a href="#whats-new">What's New</a>
+  </nav>
+  <a class="btn nav-cta" href="#location-hours">Visit us</a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+</header>
+
+<main>
+<!-- ============ PINNED SCROLL STORY ============ -->
+<section class="story" id="home">
+  <span class="marker" id="our-story" aria-hidden="true"></span>
+  <div class="stage" id="stage">
+    <div class="leaf l1" data-leaf></div><div class="leaf l2" data-leaf></div><div class="leaf l3" data-leaf></div>
+    <div class="wordmark" id="wordmark" aria-hidden="true">Pink broccoli</div>
+
+    <img class="bit" data-bit="coffee" src="assets/img/bits/coffee.webp" alt="">
+    <img class="bit" data-bit="greens" src="assets/img/bits/greens.webp" alt="">
+    <img class="bit" data-bit="raspberry" src="assets/img/bits/raspberry.webp" alt="">
+    <img class="bit" data-bit="blueberry" src="assets/img/bits/blueberry.webp" alt="">
+    <img class="bit" data-bit="blueberry2" src="assets/img/bits/blueberry2.webp" alt="">
+
+    <div class="plate" data-plate-id="hero"><b></b><img src="assets/img/plates/hero.webp" alt="A loaded breakfast plate with sausage, roasted tomatoes and greens"></div>
+    <div class="plate" data-plate-id="bene"><b></b><img src="assets/img/plates/bene.webp" alt="Poached egg on potato rosti with greens and bright pink beetroot"></div>
+    <div class="plate" data-plate-id="big"><b></b><img src="assets/img/plates/big.webp" alt="Big breakfast plate with toast, sausage, mushrooms and tomato"></div>
+    <div class="plate" data-plate-id="prawn"><b></b><img src="assets/img/plates/prawn.webp" alt="Prawn spaghetti"></div>
+
+    <div class="copy c-hero" data-copy="hero">
+      <h1>Fresh, bold, and uniquely you.</h1>
+      <p>Welcome to Pink Broccoli, Auckland's newest culinary destination. We're redefining the café experience with vibrant dishes, quality ingredients, and a dash of daring. Explore our menu, discover our story, and join us for a taste of something truly special.</p>
+      <a class="btn" href="#our-menu">Explore our menu</a>
+    </div>
+    <div class="copy" data-copy="story">
+      <h2>Our story</h2>
+      <p>Pink Broccoli is more than just a café; it's a celebration of flavour and freshness. Born from a passion for innovative food and a desire to create a welcoming space, we've landed in the heart of Auckland to bring you a dining experience that's both comforting and exciting. We believe in the power of great ingredients, artful presentation, and a menu that caters to every craving.</p>
+    </div>
+    <div class="copy" data-copy="bene">
+      <h2>Pink Broccoli Bene</h2><p class="price">$27</p>
+      <p>Two poached free range eggs on potato rosti with wilted kale and Pink Broccoli’s famous beetroot hollandaise.</p>
+      <button class="add" data-add="Pink Broccoli Bene"><i></i><span>Add to order</span></button>
+    </div>
+    <div class="copy" data-copy="big">
+      <h2>The Big Broccoli</h2><p class="price">$30</p>
+      <p>Two free range eggs your way, streaky bacon, sausage, roasted mushrooms, grilled Moroccan tomato, wilted kale with tomato relish &amp; whipped feta.</p>
+      <button class="add" data-add="The Big Broccoli"><i></i><span>Add to order</span></button>
+    </div>
+    <div class="copy" data-copy="prawn">
+      <h2>Chilli Garlic Prawn Spaghetti <small>(df)</small></h2><p class="price">$28</p>
+      <p>Tossed in garlic chilli oil.</p>
+      <button class="add" data-add="Chilli Garlic Prawn Spaghetti (df)"><i></i><span>Add to order</span></button>
+    </div>
+
+    <div class="vibe" id="vibe"><img src="assets/img/vibe.webp" alt="Pink lilies and carnations on a dark wooden table inside the café"></div>
+    <div class="copy c-vibe" data-copy="vibe">
+      <h2>Experience the Pink Broccoli vibe</h2>
+      <p>Step into a space designed for comfort and inspiration. Our café is a blend of modern aesthetics and welcoming warmth, perfect for catching up with friends, enjoying a quiet moment, or fuelling your day.</p>
+      <a class="btn" href="#location-hours">Visit us</a>
+    </div>
+    <nav class="scene-nav" aria-label="Scroll story chapters">
+      <button type="button" data-scene="0" aria-label="Fresh, bold, and uniquely you" aria-current="step"><span>01</span></button>
+      <button type="button" data-scene="1.55" aria-label="Our story"><span>02</span></button>
+      <button type="button" data-scene="3.15" aria-label="Pink Broccoli Bene"><span>03</span></button>
+      <button type="button" data-scene="4.65" aria-label="The Big Broccoli"><span>04</span></button>
+      <button type="button" data-scene="6.1" aria-label="Chilli Garlic Prawn Spaghetti"><span>05</span></button>
+      <button type="button" data-scene="7.65" aria-label="Experience the Pink Broccoli vibe"><span>06</span></button>
+    </nav>
+    <button type="button" class="scroll-pill" id="pill" aria-label="Scroll to the next chapter"><i></i>Scroll <span aria-hidden="true">↓</span></button>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="our-menu">
+  <div class="glow" id="glow"></div>
+  <div class="wrap">
+    <h2>From our kitchen</h2><p class="menu-guide">Tap a dish to add it to your order. You can adjust quantities in the order area below.</p><span class="order-feedback" id="orderFeedback" role="status" aria-live="polite"></span>
+    <div class="tabs" role="tablist" aria-label="Our Menu">
+      <button role="tab" id="t-eggs" aria-controls="p-eggs" aria-selected="true">Eggs &amp; savoury</button>
+      <button role="tab" id="t-sweet" aria-controls="p-sweet" aria-selected="false" tabindex="-1">Sweet &amp; waffles</button>
+      <button role="tab" id="t-lunch" aria-controls="p-lunch" aria-selected="false" tabindex="-1">Lunch, salad &amp; burger</button>
+      <button role="tab" id="t-kids" aria-controls="p-kids" aria-selected="false" tabindex="-1">For the Kids</button>
+      <button role="tab" id="t-own" aria-controls="p-own" aria-selected="false" tabindex="-1">Make your own</button>
+    </div>
+    <!-- Edit dishes here:  name | price | description | plate picture (optional) -->
+    <div class="panel" role="tabpanel" id="p-eggs" aria-labelledby="t-eggs">
+      <ul>
+        <li data-dish="Chilli Scrambled|19|Chilli scrambled eggs, two free range eggs on sourdough with tomato relish.|scrambled"><button class="dish" type="button" data-name="Chilli Scrambled" data-pic="scrambled" aria-pressed="false"><img class="thumb" src="assets/img/plates/scrambled.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Chilli Scrambled</span><span class="p">$19</span><span class="m" aria-hidden="true"></span><span class="d">Chilli scrambled eggs, two free range eggs on sourdough with tomato relish.</span></button></li>
+        <li data-dish="Mince on Toast|25|House beef mince on butter grilled sourdough, fried egg &amp; pecorino.|menu-mince-toast"><button class="dish" type="button" data-name="Mince on Toast" data-pic="menu-mince-toast" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-mince-toast.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Mince on Toast</span><span class="p">$25</span><span class="m" aria-hidden="true"></span><span class="d">House beef mince on butter grilled sourdough, fried egg &amp; pecorino.</span></button></li>
+        <li data-dish="Omelette|25|Cheese, onion, ham or mushroom &amp; spinach served with butter grilled sourdough &amp; pecorino.|omelette"><button class="dish" type="button" data-name="Omelette" data-pic="omelette" aria-pressed="false"><img class="thumb" src="assets/img/plates/omelette.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Omelette</span><span class="p">$25</span><span class="m" aria-hidden="true"></span><span class="d">Cheese, onion, ham or mushroom &amp; spinach served with butter grilled sourdough &amp; pecorino.</span></button></li>
+        <li data-dish="Creamy Balsamic Mushrooms|26|Mushroom medley over potato rosti, salad bed with a poached egg &amp; pecorino.|menu-balsamic-mushrooms"><button class="dish" type="button" data-name="Creamy Balsamic Mushrooms" data-pic="menu-balsamic-mushrooms" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-balsamic-mushrooms.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Creamy Balsamic Mushrooms</span><span class="p">$26</span><span class="m" aria-hidden="true"></span><span class="d">Mushroom medley over potato rosti, salad bed with a poached egg &amp; pecorino.</span></button></li>
+        <li data-dish="The Big Broccoli|30|Two free range eggs your way, streaky bacon, sausage, roasted mushrooms, grilled Moroccan tomato, wilted kale with tomato relish &amp; whipped feta.|big"><button class="dish" type="button" data-name="The Big Broccoli" data-pic="big" aria-pressed="false"><img class="thumb" src="assets/img/plates/big.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">The Big Broccoli</span><span class="p">$30</span><span class="m" aria-hidden="true"></span><span class="d">Two free range eggs your way, streaky bacon, sausage, roasted mushrooms, grilled Moroccan tomato, wilted kale with tomato relish &amp; whipped feta.</span></button></li>
+        <li data-dish="The Green Avo|27|Smashed avocado on butter-grilled sourdough with whipped feta beneath the avocado, zucchini relish, herb cherry tomato salad, cashew and roasted onion dukkah and a poached egg.|menu-green-avo"><button class="dish" type="button" data-name="The Green Avo" data-pic="menu-green-avo" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-green-avo.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">The Green Avo</span><span class="p">$27</span><span class="m" aria-hidden="true"></span><span class="d">Smashed avocado on butter-grilled sourdough with whipped feta beneath the avocado, zucchini relish, herb cherry tomato salad, cashew and roasted onion dukkah and a poached egg.</span></button></li>
+      </ul>
+      <ul>
+        <li data-dish="Pink Broccoli Bene|27|Two poached free range eggs on potato rosti with wilted kale and Pink Broccoli’s famous beetroot hollandaise. Chorizo / Bacon / Mushroom / Halloumi|bene"><button class="dish" type="button" data-name="Pink Broccoli Bene" data-pic="bene" aria-pressed="false"><img class="thumb" src="assets/img/plates/bene.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Pink Broccoli Bene</span><span class="p">$27</span><span class="m" aria-hidden="true"></span><span class="d">Two poached free range eggs on potato rosti with wilted kale and Pink Broccoli’s famous beetroot hollandaise. Chorizo / Bacon / Mushroom / Halloumi</span></button></li>
+        <li data-dish="Pink Broccoli Bene, fried or grilled chicken|28||menu-bene-chicken"><button class="dish" type="button" data-name="Pink Broccoli Bene, fried or grilled chicken" data-pic="menu-bene-chicken" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-bene-chicken.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Pink Broccoli Bene, fried or grilled chicken</span><span class="p">$28</span><span class="m" aria-hidden="true"></span></button></li>
+        <li data-dish="Pink Broccoli Bene, salmon|28||menu-bene-salmon"><button class="dish" type="button" data-name="Pink Broccoli Bene, salmon" data-pic="menu-bene-salmon" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-bene-salmon.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Pink Broccoli Bene, salmon</span><span class="p">$28</span><span class="m" aria-hidden="true"></span></button></li>
+        <li data-dish="Vegan Your Way (vg)|20|Scrambled tofu on sourdough, w/ tomato relish. (nga +3.5)|menu-vegan-toast"><button class="dish" type="button" data-name="Vegan Your Way (vg)" data-pic="menu-vegan-toast" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-vegan-toast.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Vegan Your Way (vg)</span><span class="p">$20</span><span class="m" aria-hidden="true"></span><span class="d">Scrambled tofu on sourdough, w/ tomato relish. (nga +3.5)</span></button></li>
+        <li data-dish="Go Vegan Chilli Scrambled|22|+ $2 (contains sesame)|menu-vegan-chilli"><button class="dish" type="button" data-name="Go Vegan Chilli Scrambled" data-pic="menu-vegan-chilli" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-vegan-chilli.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Go Vegan Chilli Scrambled</span><span class="p">$22</span><span class="m" aria-hidden="true"></span><span class="d">+ $2 (contains sesame)</span></button></li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-sweet" aria-labelledby="t-sweet" hidden>
+      <ul>
+        <li data-dish="Granola|24|House-made granola, seasonal fruit, Greek yoghurt, berry compote, toasted nuts and a drizzle of honey.|granola"><button class="dish" type="button" data-name="Granola" data-pic="granola" aria-pressed="false"><img class="thumb" src="assets/img/plates/granola.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Granola</span><span class="p">$24</span><span class="m" aria-hidden="true"></span><span class="d">House-made granola, seasonal fruit, Greek yoghurt, berry compote, toasted nuts and a drizzle of honey.</span></button></li>
+        <li data-dish="Strawberry Shortcake Waffles|26|Warm waffles, fresh strawberries, vanilla whipped cream, biscuit crumb, maple syrup.|waffles"><button class="dish" type="button" data-name="Strawberry Shortcake Waffles" data-pic="waffles" aria-pressed="false"><img class="thumb" src="assets/img/plates/waffles.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Strawberry Shortcake Waffles</span><span class="p">$26</span><span class="m" aria-hidden="true"></span><span class="d">Warm waffles, fresh strawberries, vanilla whipped cream, biscuit crumb, maple syrup.</span></button></li>
+      </ul>
+      <ul>
+        <li data-dish="Banana Biscoff French Toast|26|Caramelised brioche, banana, Biscoff crumb, vanilla whipped cream, maple syrup.|menu-biscoff-toast"><button class="dish" type="button" data-name="Banana Biscoff French Toast" data-pic="menu-biscoff-toast" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-biscoff-toast.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Banana Biscoff French Toast</span><span class="p">$26</span><span class="m" aria-hidden="true"></span><span class="d">Caramelised brioche, banana, Biscoff crumb, vanilla whipped cream, maple syrup.</span></button></li>
+        <li data-dish="Hot Honey Chicken Bacon Waffles|29|Crispy fried chicken, fluffy waffles, hot honey, maple bacon, pickled onion.|menu-hot-honey-waffles"><button class="dish" type="button" data-name="Hot Honey Chicken Bacon Waffles" data-pic="menu-hot-honey-waffles" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-hot-honey-waffles.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Hot Honey Chicken Bacon Waffles</span><span class="p">$29</span><span class="m" aria-hidden="true"></span><span class="d">Crispy fried chicken, fluffy waffles, hot honey, maple bacon, pickled onion.</span></button></li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-lunch" aria-labelledby="t-lunch" hidden>
+      <ul>
+        <li data-dish="Vietnamese Chicken Salad|27|Grilled or fried chicken on a bed of medley salad with nuts and shallots.|salad"><button class="dish" type="button" data-name="Vietnamese Chicken Salad" data-pic="salad" aria-pressed="false"><img class="thumb" src="assets/img/plates/salad.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Vietnamese Chicken Salad</span><span class="p">$27</span><span class="m" aria-hidden="true"></span><span class="d">Grilled or fried chicken on a bed of medley salad with nuts and shallots.</span></button></li>
+        <li data-dish="Cluckin Crunch Burger|28|Fried chicken, medley slaw, pickle gherkins and onion, tasty cheese, with fries.|menu-burger"><button class="dish" type="button" data-name="Cluckin Crunch Burger" data-pic="menu-burger" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-burger.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Cluckin Crunch Burger</span><span class="p">$28</span><span class="m" aria-hidden="true"></span><span class="d">Fried chicken, medley slaw, pickle gherkins and onion, tasty cheese, with fries.</span></button></li>
+      </ul>
+      <ul>
+        <li data-dish="Chilli Garlic Prawn Spaghetti (df)|28|Tossed in garlic chilli oil.|prawn"><button class="dish" type="button" data-name="Chilli Garlic Prawn Spaghetti (df)" data-pic="prawn" aria-pressed="false"><img class="thumb" src="assets/img/plates/prawn.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Chilli Garlic Prawn Spaghetti (df)</span><span class="p">$28</span><span class="m" aria-hidden="true"></span><span class="d">Tossed in garlic chilli oil.</span></button></li>
+        <li data-dish="Creamee Bacon, Mushroom Spaghetti|28|Pan fried bacon &amp; mushroom in creamee garlic sauce w/ pecorino &amp; bacon crumb.|menu-creamy-spaghetti"><button class="dish" type="button" data-name="Creamee Bacon, Mushroom Spaghetti" data-pic="menu-creamy-spaghetti" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-creamy-spaghetti.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Creamee Bacon, Mushroom Spaghetti</span><span class="p">$28</span><span class="m" aria-hidden="true"></span><span class="d">Pan fried bacon &amp; mushroom in creamee garlic sauce w/ pecorino &amp; bacon crumb.</span></button></li>
+      </ul>
+    </div>
+    <div class="panel" role="tabpanel" id="p-kids" aria-labelledby="t-kids" hidden>
+      <ul>
+        <li data-dish="Chicken Nuggees n Fries|14||menu-kids-nuggets"><button class="dish" type="button" data-name="Chicken Nuggees n Fries" data-pic="menu-kids-nuggets" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-kids-nuggets.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Chicken Nuggees n Fries</span><span class="p">$14</span><span class="m" aria-hidden="true"></span></button></li>
+        <li data-dish="Kids Waffle (v)|16|Grilled banana, maple syrup, mascarpone cream &amp; berry crumb|menu-kids-waffle"><button class="dish" type="button" data-name="Kids Waffle (v)" data-pic="menu-kids-waffle" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-kids-waffle.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Kids Waffle (v)</span><span class="p">$16</span><span class="m" aria-hidden="true"></span><span class="d">Grilled banana, maple syrup, mascarpone cream &amp; berry crumb</span></button></li>
+      </ul>
+      <ul>
+        <li data-dish="Junior Bacon Eggs Bene (nga)|17|On rosti w/ wilted greens &amp; our famous beetroot hollandaise|menu-junior-bene"><button class="dish" type="button" data-name="Junior Bacon Eggs Bene (nga)" data-pic="menu-junior-bene" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-junior-bene.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Junior Bacon Eggs Bene (nga)</span><span class="p">$17</span><span class="m" aria-hidden="true"></span><span class="d">On rosti w/ wilted greens &amp; our famous beetroot hollandaise</span></button></li>
+        <li data-dish="Junior Spaghetti|18|Pan fried bacon &amp; mushroom in creamee garlic sauce w/ pecorino|menu-junior-spaghetti"><button class="dish" type="button" data-name="Junior Spaghetti" data-pic="menu-junior-spaghetti" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-junior-spaghetti.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Junior Spaghetti</span><span class="p">$18</span><span class="m" aria-hidden="true"></span><span class="d">Pan fried bacon &amp; mushroom in creamee garlic sauce w/ pecorino</span></button></li>
+      </ul>
+    </div>
+    <div class="panel three" role="tabpanel" id="p-own" aria-labelledby="t-own" hidden>
+      <p class="lead">Add a little extra to make it yours</p>
+      <div><h3>$7.90 each</h3><ul>
+        <li data-dish="1/2 Grilled Tomato|7.9||menu-grilled-tomato"><button class="dish" type="button" data-name="1/2 Grilled Tomato" data-pic="menu-grilled-tomato" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-grilled-tomato.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">1/2 Grilled Tomato</span><span class="p">$7.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="1/2 Avocado|7.9||menu-avocado"><button class="dish" type="button" data-name="1/2 Avocado" data-pic="menu-avocado" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-avocado.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">1/2 Avocado</span><span class="p">$7.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Scrambled Tofu|7.9||menu-tofu"><button class="dish" type="button" data-name="Scrambled Tofu" data-pic="menu-tofu" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-tofu.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Scrambled Tofu</span><span class="p">$7.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Wilted Greens|7.9||menu-greens"><button class="dish" type="button" data-name="Wilted Greens" data-pic="menu-greens" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-greens.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Wilted Greens</span><span class="p">$7.90</span><span class="m" aria-hidden="true"></span></button></li></ul></div>
+      <div><h3>$8.90 each</h3><ul>
+        <li data-dish="Bacon|8.9||menu-bacon"><button class="dish" type="button" data-name="Bacon" data-pic="menu-bacon" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-bacon.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Bacon</span><span class="p">$8.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Smoked Salmon|8.9||menu-smoked-salmon"><button class="dish" type="button" data-name="Smoked Salmon" data-pic="menu-smoked-salmon" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-smoked-salmon.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Smoked Salmon</span><span class="p">$8.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Mushrooms|8.9||menu-mushrooms"><button class="dish" type="button" data-name="Mushrooms" data-pic="menu-mushrooms" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-mushrooms.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Mushrooms</span><span class="p">$8.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Chorizo|8.9||menu-chorizo"><button class="dish" type="button" data-name="Chorizo" data-pic="menu-chorizo" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-chorizo.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Chorizo</span><span class="p">$8.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Halloumi|8.9||menu-halloumi"><button class="dish" type="button" data-name="Halloumi" data-pic="menu-halloumi" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-halloumi.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Halloumi</span><span class="p">$8.90</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Rosti|8.9||menu-rosti"><button class="dish" type="button" data-name="Rosti" data-pic="menu-rosti" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-rosti.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Rosti</span><span class="p">$8.90</span><span class="m" aria-hidden="true"></span></button></li></ul></div>
+      <div><h3>Extras</h3><ul>
+        <li data-dish="Fries|10||menu-fries"><button class="dish" type="button" data-name="Fries" data-pic="menu-fries" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-fries.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Fries</span><span class="p">$10</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Free range egg|3.5||menu-egg"><button class="dish" type="button" data-name="Free range egg" data-pic="menu-egg" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-egg.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Free range egg</span><span class="p">$3.50</span><span class="m" aria-hidden="true"></span></button></li><li data-dish="Two pieces of sourdough|5.5||menu-sourdough"><button class="dish" type="button" data-name="Two pieces of sourdough" data-pic="menu-sourdough" aria-pressed="false"><img class="thumb" src="assets/img/plates/menu-sourdough.webp" alt="" width="320" height="320" loading="lazy" decoding="async"><span class="n">Two pieces of sourdough</span><span class="p">$5.50</span><span class="m" aria-hidden="true"></span></button></li></ul></div>
+    </div>
+    <div class="menu-foot">
+      <div class="notes">
+        <p>V - Vegetarian &nbsp; VG/VGO - Vegan/On request &nbsp; NGA – No Gluten added &nbsp; DF/DFO - Dairy Free/On request</p>
+        <p><strong>Please advise of any dietary or allergy requirements</strong></p>
+        <p>Please understand we occasionally have stock issues - we do our absolute best to present your meal with quality &amp; value</p>
+      </div>
+      <div class="tally"><span id="tally" aria-live="polite">No dishes selected</span><a class="btn" href="#your-order">Review order <span aria-hidden="true">&#8594;</span></a></div>
+    </div>
+  </div>
+  <div class="float-plate" id="floatPlate" aria-hidden="true"><img alt="" decoding="async"></div>
+</section>
+
+<!-- ============ ORDER REVIEW ============ -->
+<section class="order-section" id="your-order" aria-labelledby="order-title">
+  <div class="order-wrap">
+    <div class="order-heading"><div><span class="order-kicker">MAKE IT YOURS</span><h2 id="order-title">Your order</h2><p>Review your chosen dishes and quantities before continuing to your table request.</p></div><a class="order-browse" href="#our-menu">Back to menu <span aria-hidden="true">&#8599;</span></a></div>
+    <div class="order-grid">
+      <div class="order-items">
+        <div class="order-items-head"><h3>Selected dishes <span id="orderCount" class="order-badge">0</span></h3><button id="clearOrder" type="button" hidden>Clear order</button></div>
+        <div id="orderEmpty" class="order-empty">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="17"/><path d="M32 25v14m-7-7h14" stroke-linecap="round"/></svg>
+          <h3>Your order is empty</h3><p>Explore the menu and add the dishes you love.</p><a class="btn" href="#our-menu">Explore our menu</a>
+        </div>
+        <ul id="orderList" class="order-list" aria-label="Selected dishes" hidden></ul>
+      </div>
+      <aside class="order-summary" aria-label="Order summary">
+        <span class="order-kicker">YOUR TABLE</span><h3>Order summary</h3>
+        <div class="order-summary-line"><span>Items</span><strong id="orderUnits">0</strong></div>
+        <div class="order-summary-total"><span>Subtotal <small>NZD</small></span><strong id="orderSubtotal">$0.00</strong></div>
+        <p id="orderSummaryNote">Add dishes from the menu or continue with just a table request.</p>
+        <a href="#location-hours" class="btn order-continue">Continue to table request <span aria-hidden="true">&#8594;</span></a>
+        <small class="order-disclaimer">This is a request only. Food orders and reservations are not confirmed until the café replies.</small>
+      </aside>
+    </div>
+  </div>
+</section>
+<a id="floatingOrder" class="floating-order" href="#your-order" hidden><span><small>YOUR ORDER</small><strong id="floatingTotal">0 items · $0.00</strong></span><span class="floating-action">Review order &#8594;</span></a>
+
+<!-- ============ VISIT ============ -->
+<section class="visit" id="location-hours">
+  <div class="dial-side">
+    <div class="leaf l1"></div><div class="leaf l2"></div>
+    <div class="dial-stage">
+    <div class="dial-heading"><span>MAKE TIME FOR GOOD FOOD</span><strong>Choose your time</strong></div>
+    <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Table request time" aria-describedby="dialHint">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <radialGradient id="rim" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#3f624c"/><stop offset="1" stop-color="#1b3024"/></radialGradient>
+          <radialGradient id="face" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fbf3e8"/><stop offset="1" stop-color="#ecdccb"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="196" fill="url(#rim)"/><circle cx="200" cy="200" r="194" fill="none" stroke="#b08a66" stroke-width="3"/>
+        <circle cx="200" cy="200" r="183" fill="none" stroke="#f8ede2" stroke-width="2" opacity=".14"/>
+        <path id="openArc" fill="none" stroke="#edb9c4" stroke-width="4" stroke-linecap="round" opacity=".42"/>
+        <path id="selectedArc" fill="none" stroke="#f2a7b7" stroke-width="5" stroke-linecap="round"/>
+        <circle id="hoverDot" r="5" fill="#f2a7b7" stroke="#fff" stroke-width="2" opacity="0"/>
+        <circle cx="200" cy="200" r="122" fill="url(#face)"/>
+        <g id="ticks"></g>
+        <circle cx="200" cy="200" r="118" fill="none" stroke="#bda88f" stroke-width=".7"/>
+        <text x="200" y="262" class="dial-name">Pink broccoli</text>
+        <g id="minuteHand"><path d="M195 205 L197 66 Q200 57 203 66 L205 205 Z" fill="#98704c"/><circle cx="200" cy="63" r="9" fill="#d6ad79" stroke="#fdf4e6" stroke-width="2.5"/><path d="M200 200 L200 63" stroke="transparent" stroke-width="25" stroke-linecap="round"/></g>
+        <g id="hand"><path d="M191 206 L195 112 Q200 101 205 112 L209 206 Z" fill="#c9526f"/><circle cx="200" cy="107" r="10" fill="#f2a7b7" stroke="#fff" stroke-width="2.5"/></g>
+        <circle cx="200" cy="200" r="17" fill="#c9526f"/><circle cx="196" cy="195" r="5" fill="#fff" opacity=".45"/>
+      </svg>
+    </div>
+    <div class="dial-readout"><span>Your selected time</span><strong id="dialTime">9:00 AM</strong><div class="hand-legend"><span><i class="hour-key"></i>Hour</span><span><i class="minute-key"></i>Minute</span></div><small id="dialHint">Drag either hand or tap a time. Arrow keys adjust in 15-minute steps.</small></div>
+    </div>
+  </div>
+  <form class="panel-visit" id="form" novalidate>
+    <div class="visit-heading"><span class="visit-kicker">A TABLE AT PINK BROCCOLI</span><h2>Visit us</h2></div>
+    <div class="visit-info"><p><strong>Opening Hours</strong><br>Monday to Friday · 6:30 AM - 3:00 PM<br>Saturday-Sunday · 7:30 AM-3:00</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=614+Remuera+Road+Remuera+Auckland+1050" target="_blank" rel="noopener noreferrer">614 Remuera rd<br>Remuera , Auckland 1050<br>New Zealand ↗</a></p></div>
+    <div class="when"><button type="button" class="step" data-t="-15" aria-label="Earlier">−</button><output id="timeOut">9:00 AM</output><button type="button" class="step" data-t="15" aria-label="Later">+</button><small>Drag either hand,<br>or use the buttons.</small></div>
+    <div class="quick-times" aria-label="Quick time selection"><span>Quick select</span><div><button type="button" data-time="480" aria-pressed="false">8:00 AM</button><button type="button" data-time="600" aria-pressed="false">10:00 AM</button><button type="button" data-time="720" aria-pressed="false">12:00 PM</button><button type="button" data-time="840" aria-pressed="false">2:00 PM</button></div></div>
+    <div class="row">
+      <fieldset><legend>Day</legend><div class="chips"><button type="button" class="chip" data-day="0">Today</button><button type="button" class="chip" data-day="1">Tomorrow</button><input type="date" id="date" aria-label="Pick a date"></div></fieldset>
+      <fieldset><legend>Guests</legend><div class="guests"><button type="button" class="step" data-g="-1" aria-label="Fewer guests">−</button><output id="guests">2</output><button type="button" class="step" data-g="1" aria-label="More guests">+</button></div></fieldset>
+    </div>
+    <div class="row">
+      <label>Your name<input id="name" autocomplete="name" required></label>
+      <label>Your phone<input id="phone" type="tel" autocomplete="tel" required></label>
+    </div>
+    <label>Any dietary or allergy requirements<input id="notes"></label>
+    <div class="booking-order" id="picked" hidden><div><span class="legend">Selected dishes</span><strong id="bookingOrderLine">0 items · $0.00</strong></div><a href="#your-order">Edit order &#8599;</a></div>
+    <p class="error" id="error" role="alert"></p>
+    <div class="booking-summary"><span>Your table request</span><strong id="bookingSummary">Tomorrow · 9:00 AM · 2 guests</strong></div>
+    <p class="booking-note">Choose a time and prepare a table request. Your reservation is not confirmed until the café replies.</p><button class="btn" type="submit">Prepare my table request</button>
+    <div class="sent" id="sent" role="status" aria-live="polite" hidden><p>Your request is ready. Review the details below, then open your email app and press send, or copy it and email <a href="mailto:hello@pinkbroccoli.nz">hello@pinkbroccoli.nz</a>. No booking has been sent yet.</p><pre id="msg"></pre><div class="request-actions"><a class="btn" id="emailRequest" href="mailto:hello@pinkbroccoli.nz">Open email draft ↗</a><button type="button" class="chip" id="copy">Copy request</button></div></div>
+    <noscript><p>To request a table, call <a href="tel:+64220577972">+64 22 057 7972</a> or email <a href="mailto:hello@pinkbroccoli.nz">hello@pinkbroccoli.nz</a>.</p></noscript>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-intro">
+    <div><span class="footer-kicker">REMUERA &middot; AUCKLAND</span><h2>See you at Pink Broccoli.</h2></div>
+    <a class="footer-visit" href="#location-hours">Plan your visit <span aria-hidden="true">&#8599;</span></a>
+  </div>
+  <div class="cols">
+    <div><h3><span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></span>Opening Hours</h3><p>Monday to Friday<br><b>6:30 AM - 3:00 PM</b></p><p>Saturday-Sunday<br><b>7:30 AM-3:00</b></p></div>
+    <div><h3><span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 10c0 5-7 10-7 10s-7-5-7-10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg></span>Location</h3><p><a href="https://www.google.com/maps/search/?api=1&query=614+Remuera+Road+Remuera+Auckland+1050" target="_blank" rel="noopener">614 Remuera rd<br>Remuera , Auckland 1050<br>New Zealand</a></p><a class="footer-detail" href="https://www.google.com/maps/search/?api=1&amp;query=614+Remuera+Road+Remuera+Auckland+1050" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">&#8599;</span></a></div>
+    <div><h3><span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>Contact</h3><p><a href="tel:+64220577972">+64 22 057 7972</a><br><a href="mailto:hello@pinkbroccoli.nz">hello@pinkbroccoli.nz</a></p></div>
+    <div id="whats-new"><h3><span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg></span>What's New</h3><p><a href="https://instagram.com/pinkb_roccoli" target="_blank" rel="noopener">Instagram <span aria-hidden="true">&#8599;</span></a></p><p class="footer-note">Follow along for a little Pink Broccoli inspiration.</p></div>
+  </div>
+  <div class="foot-mark" aria-hidden="true">Pink broccoli</div>
+  <div class="footer-bottom"><a class="back-top" href="#home">Back to top <span aria-hidden="true">&#8593;</span></a><p class="legal">&copy; 2026 Pink broccoli</p></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
